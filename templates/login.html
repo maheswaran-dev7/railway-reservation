@@ -1,0 +1,120 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRTC BOOKING</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="icon" type="img/icon" href="img/">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+   
+   
+
+<body class="show-popup">
+
+    <header>
+             
+        <nav class="navbar">
+           <label for="nav-check"  id="menu" class="material-symbols-outlined">
+menu
+ </label>
+            <h2>Indian Railway</h2>
+             
+            <ul class="links">
+   
+                <li><a href="#">Home</a></li>
+                 <li><a href="#">About</a></li>
+                  <li><a href="#">Help</a></li>
+                    <li class="reg-page"><a href="#">Register</a></li>
+                   <li><a href="#">Contact Us</a></li>
+            </ul>
+            <button class="login-btn">LOG IN</button>
+        </nav>
+        <label for="nav-check"  id="close1" class="material-symbols-outlined">
+close
+ </label>
+    </header>
+    <div class="blur-bg-overlay"></div>
+   <div class="form-login">
+
+
+  
+<label for="nav-check"  id="close" class="material-symbols-outlined">
+close
+ </label>
+    <h2>Login Here</h2>
+   <form action="/login_check" method="POST">
+    <div class="input-box">
+      
+    <input type="text" placeholder="Enter Your Email" name="email"> 
+    
+    <input class="password" type="password" placeholder="Enter your password" name="password">
+ 
+    </div>
+    <button class="btn"><a href="#">Login</a></button>
+    <p class="links">Don't have an account<br>
+    <a class="anger" href="#">Register</a>  here</p>
+    <p class="icon-title">Login With</p>
+    <div class="icons">
+        <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+          <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+           <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+             <a href="#"><ion-icon name="logo-whatsapp"></ion-icon></a> 
+    </div>
+   
+
+   </div>
+   </form>
+  
+<div class="register-login">
+ <span class="close-reg">
+  <i class="uil uil-times"></i>
+</span>
+
+    <h2>Register</h2>
+      <form action="/register_data" method="POST">
+    <div class="input-box">
+       <input type="text" placeholder="Enter Your Name" name="username" />
+    <input type="text" placeholder="Enter Your Email" name="email" />
+     <i class="uil uil-mail"></i>
+    <input class="password" type="password" placeholder="Create password" name="password">
+    </div>
+    <div class="policy-text">
+      <input type="checkbox" id="policy">
+
+        <label for="policy" class="terms">
+I agree the<a href="#">   Terms & Condition</a>
+        </label>
+      
+      <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+    </div>
+  <button type="submit" class="btn-register">
+    Register
+</button>
+    <div class="reg-1">
+    <p class="links">Already have an account?<br>
+    <a class="anger-login" href="#">Login</a></p>
+    </div>
+    <div class="reg-login">
+    Login With</div>
+    <div class="icons-reg">
+        <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+          <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+           <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+             <a href="#"><ion-icon name="logo-whatsapp"></ion-icon></a> 
+    </div>
+    </form>
+  </div>
+<div class="page-footer">
+    © 2026 Indian Railway Reservation System | Developed by Maheswaran
+</div>
+</body>
+
+
+<script src="{{ url_for('static', filename='style.js') }}"></script>
+ 
+</html>

@@ -1,0 +1,525 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box
+}
+
+body
+{
+    width: 101%;
+    height:100vh;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.527)60%, rgba(0, 0, 0, 0.521)60%), url(/static/image/train..jpg.jpeg) no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+.header{
+   position: fixed;
+   width: 100%;
+   left: 0;
+   top:0;
+   padding: 0 10px;
+}
+.navbar h2{
+    font-size:.1.7rem ;
+    font-weight: bold;
+    color: #ff3c00;
+    margin-left: 10px;
+}
+.navbar{
+display: flex;
+padding: 10px 0;
+align-items: center;
+justify-content: space-between;
+margin: 0 auto;
+max-width: 1200px;
+ margin-top: 10px;
+
+}
+.navbar .bars{
+    color: #f5f2f2;
+    font-size: 20px;
+    cursor: pointer;
+    display: none;
+}
+.navbar .times{
+    color: #f5f2f2;
+    font-size: 20px;
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    top:20px;
+
+}
+.navbar .links{
+    display: flex;
+    list-style: none ;
+    gap: 39px;
+    margin-left: 90px;
+   
+}
+.navbar .links a{
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: aliceblue;
+   transition:0.4s ease-in-out;
+}
+.navbar .links a:hover{
+    color: #ff3c00;
+
+}
+.navbar .login-btn{
+border: none;
+outline: none;
+font-weight: 600;
+font-size: 1rem;
+padding: 9px  15px;
+border-radius: 3px;
+color: #ffffff;
+background:#ff3300c4;
+cursor: pointer;
+}
+.form-login{
+    width:240px;
+    height:380px;
+    background:linear-gradient(rgba(0,0,0,0.5));
+    position: absolute;
+    top :30px;
+    left:600px;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 89px;
+    display: none;
+   
+   
+   
+        
+}
+
+.blur-bg-overlay{
+    position: fixed;
+    top:0;
+   left:0;
+ width: 100%;
+ height: 100%;
+   backdrop-filter: blur(4px);
+   transition: 0.1s ease;
+   display: none;
+}
+
+.form-login h2{
+    width: 150px;
+    font-family: sans-serif;
+    margin-left: 18px;
+    text-align: center;
+    color: #ff3c00;
+    font-size: 22px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    margin-top: 12px;
+
+}
+
+input{
+    width: 190px;
+    height: 35px;
+    background: transparent;
+    border-bottom: 1px solid #ff3c00;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    color: aliceblue;
+    font-size: 15px;
+    letter-spacing: 1px;
+    font-family: sans-serif;
+   
+}
+.input-box{
+    margin-top: 5px;
+   
+}
+.form-login  input:focus{
+    outline: none;
+}
+.register-login input:focus{
+      outline: none;
+}
+::placeholder{
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.btn{
+    width: 100%;
+    height:35px;
+    background: #ff3c00;
+    border: none;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+.btn:active{
+    transform: scale(0.98);
+}
+.btn a{
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-decoration: none;
+    color: #ffffff;
+    transition:0.4s ease-in-out;
+}
+.links{
+    margin-top: 10px;
+    text-align: center;
+    color: white;
+    font-size: 15px;
+    font-weight: 400;
+}
+.anger{
+    color: #ff3c00;
+    font-size: 15px;
+    font-weight: 600;
+       text-decoration: none;
+     
+}
+.anger-login{
+       color: #ff3c00;
+    font-size: 15px;
+    font-weight: 600;
+       text-decoration: none;
+}
+
+.icons a{
+  text-decoration: none;
+  color: #ffffff
+}
+.icons .icons-reg ion-icon{
+    color: #ffffff;
+    font-size: 25px;
+    margin-top: 30px;
+    margin-left: 12px;
+   text-align: center;
+
+}
+.icons-reg ion-icon{
+    color: #ffffff;
+    font-size: 25px;
+   
+    margin-left: 15px;
+   text-align: center;
+
+}
+.icons{
+    margin-left: 15px;
+    margin-top: 15px;
+
+  
+}
+.icons ion-icon{
+   font-size: 25px;
+   margin-left: 10px;
+    
+}
+.icon-title{
+    color:#ffffff;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 15px;
+    margin-top: 20px;
+    text-align: center;
+}
+.bi{
+   position: absolute;
+   top:5px;
+   right: 5px;
+   color: #f5f2f2;
+   background-color:transparent;
+width: 25px;
+height: 25px;
+}
+.bi bie-envelope{
+    position:relative;
+    top:200px;
+    
+}
+.register-login{
+     width:240px;
+    min-height:520px;
+    height:auto;
+    background:linear-gradient(rgba(0,0,0,0.5));
+    position: absolute;
+    top :30px;
+    left:600px;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 89px;
+  display: none;
+}
+.register-login h2{
+    width: 150px;
+    font-family: sans-serif;
+    margin-left: 18px;
+    text-align: center;
+    color: #ff3c00;
+    font-size: 22px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    margin-top: 12px;
+
+}
+#policy{
+    height:15px;
+    width:15px;
+    font-weight: bold;
+}
+#policy a{
+    font-weight: bold;
+}
+.policy-text{
+    margin-top: 10px;
+    
+}
+footer{
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding:15px;
+}
+.btn-register{
+ width: 100%;
+    height:35px;
+    background: #ff3c00;
+    border: none;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.terms{
+    color: aliceblue;
+    font-size: 15px;
+    font-weight: 500;
+}
+.terms a{
+    color:#ff3c00;
+    font-weight: 200;
+
+}
+.reg-1{
+    margin-top: 5px;
+}
+.icons-2 ion-icon{
+    margin-top: 10px;
+        color: #ffffff;
+    font-size: 25px;
+    margin-top: 30px;
+    margin-left: 12px;
+   text-align: center;
+}
+.icons-2{
+    margin-top: 0;
+}
+.reg-login{
+    margin-top: 0px;
+}
+.btn-register a{
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-decoration: none;
+    color: #ffffff;
+    transition:0.4s ease-in-out;
+}
+.reg-login{
+    color:#ffffff;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 15px;
+    margin-top: 8px;
+    text-align: center;
+}
+.icons-reg{
+    margin-top: 10px;
+
+}
+.close{
+    position: absolute;
+    top:10px;
+    right:10px;
+    color: #f5f2f2;
+    font-size: 20px;    
+}
+.close:active{
+   
+    transform: scale(0.98);
+}
+.close-reg{
+    position: absolute;
+    top:10px;
+    right:10px;
+    color: #f5f2f2;
+    font-size: 20px; 
+}
+
+   #menu{
+ display: none;
+   }
+#close1{
+    color: white;
+    cursor: pointer;
+    position: absolute;
+    right: 10px;
+    top: 20px;
+    display:none ;
+}
+.copyright{
+    width:100%;
+    background:#111;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+    font-size:14px;
+    position:relative;
+    bottom: 0; 
+}
+.page-footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0,0,0,.8);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    z-index: 9999;
+}
+@media screen and (max-width: 768px)
+{
+body{
+    width: 100%;
+    overflow-x: hidden;
+}
+
+
+
+.navbar{
+    padding: 15px;
+}
+
+.navbar h2{
+    font-size: 22px;
+    margin-left: 50px;
+}
+
+#menu{
+    display: block;
+    position: absolute;
+    left: 20px;
+    top: 20px;
+    color: #ff3c00;
+    cursor: pointer;
+}
+
+#close1{
+    display: block;
+    position: absolute;
+    right: 20px;
+    top: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+
+
+.navbar .links{
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 250px;
+    height: 100vh;
+    background: rgba(0,0,0,0.95);
+    flex-direction: column;
+    padding-top: 80px;
+    gap: 30px;
+    transition: 0.4s;
+    z-index: 1000;
+}
+
+.navbar .links.active{
+    left: 0;
+}
+
+.navbar .links li{
+    margin-left: 20px;
+}
+
+.navbar .links a{
+    font-size: 18px;
+}
+
+
+.navbar .login-btn{
+    position: absolute;
+    right: 20px;
+    top: 12px;
+    padding: 8px 14px;
+    font-size: 14px;
+}
+
+
+
+.form-login{
+    width: 90%;
+    max-width: 320px;
+    height: auto;
+    left: 50%;
+    top: 90px;
+    transform: translateX(-50%);
+    padding: 20px;
+    margin-top: 0;
+}
+
+
+
+.register-login{
+    width: 90%;
+    max-width: 320px;
+    height: auto;
+    left: 50%;
+    top: 90px;
+    transform: translateX(-50%);
+    padding: 20px;
+    margin-top: 0;
+}
+
+
+
+input{
+    width: 100%;
+    margin-top: 15px;
+}
+
+
+
+.btn,.btn-register{
+    width: 100%;
+    margin-top: 20px;
+}
+
+
+
+.icons,.icons-reg{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.icons ion-icon,.icons-reg ion-icon{
+    margin-left: 10px;
+    font-size: 24px;
+}
+
+
+
+.links,.icon-title,.reg-login{
+    text-align: center;
+}
+}
